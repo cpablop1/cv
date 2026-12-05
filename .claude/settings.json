@@ -3,7 +3,14 @@
     "allow": [
       "PowerShell(\\(Get-Command markitdown -ErrorAction SilentlyContinue\\).Source; python -m pip show markitdown 2>$null | Select-Object -First 2)",
       "PowerShell(git branch -a; git status --short; Test-Path \"$env:USERPROFILE\\\\.claude\\\\CLAUDE.md\")",
-      "PowerShell(git switch -c dev)"
+      "PowerShell(git switch -c dev)",
+      "Read(//c/Users/cpabl/.claude/uploads/6df59a99-19e6-4adc-bb11-91c59b894fed/**)",
+      "Bash(python -c \"import PIL; print\\(PIL.__version__\\)\")",
+      "mcp__claude_ai_Notion__notion-search",
+      "mcp__claude_ai_Notion__notion-fetch",
+      "Bash(python -c \"import json,sys; d=json.load\\(open\\('mcp-claude_ai_Notion-notion-fetch-1796488903307-g8kk1y.txt',encoding='utf-8'\\)\\); t=d['text']; print\\(len\\(t\\)\\); open\\('C:/Users/cpabl/AppData/Local/Temp/claude/s/710822514394/scratchpad/clinic.txt','w',encoding='utf-8'\\).write\\(t\\)\")",
+      "mcp__claude_ai_Notion__notion-create-pages",
+      "mcp__claude_ai_Notion__notion-update-page"
     ]
   }
 }
