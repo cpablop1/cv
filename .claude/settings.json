@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(\\(Get-Command markitdown -ErrorAction SilentlyContinue\\).Source; python -m pip show markitdown 2>$null | Select-Object -First 2)",
+      "PowerShell(git branch -a; git status --short; Test-Path \"$env:USERPROFILE\\\\.claude\\\\CLAUDE.md\")",
+      "PowerShell(git switch -c dev)"
+    ]
+  }
+}
